@@ -1,0 +1,109 @@
+title: Settings
+tabs:
+  sitio:
+    display: Sitio
+    sections:
+      -
+        fields:
+          -
+            handle: site_logo
+            field:
+              type: assets
+              display: Logo del sitio
+              max_files: 1
+          -
+            handle: site_name_override
+            field:
+              type: text
+              display: Nombre del sitio (override)
+              instructions: 'Si está vacío se usa el nombre configurado en Statamic'
+  contacto:
+    display: Contacto
+    sections:
+      -
+        fields:
+          -
+            handle: contact_email
+            field:
+              type: text
+              display: Correo de contacto
+              input_type: email
+          -
+            handle: contact_phone
+            field:
+              type: text
+              display: Teléfono
+  redes_sociales:
+    display: Redes Sociales
+    sections:
+      -
+        fields:
+          -
+            handle: social_networks
+            field:
+              type: grid
+              display: Redes Sociales
+              add_row: Agregar red social
+              fields:
+                -
+                  handle: network
+                  field:
+                    type: select
+                    display: Red Social
+                    options:
+                      instagram: Instagram
+                      facebook: Facebook
+                      twitter: 'X (Twitter)'
+                      linkedin: LinkedIn
+                      youtube: YouTube
+                      tiktok: TikTok
+                      pinterest: Pinterest
+                -
+                  handle: url
+                  field:
+                    type: text
+                    display: URL
+                    input_type: url
+  analytics:
+    display: Analytics
+    sections:
+      -
+        fields:
+          -
+            handle: gtm_code
+            field:
+              type: text
+              display: Google Tag Manager ID
+              instructions: 'Ej: GTM-XXXXXXX'
+          -
+            handle: custom_scripts
+            field:
+              type: code
+              display: Scripts personalizados
+              instructions: 'Scripts externos adicionales (se inyectan en producción)'
+              mode: htmlmixed
+  seo:
+    display: SEO Global
+    sections:
+      -
+        instructions: 'Valores por defecto cuando una página no tiene SEO configurado'
+        fields:
+          -
+            handle: seo_title
+            field:
+              type: text
+              display: Meta Title por defecto
+              character_limit: 60
+          -
+            handle: seo_description
+            field:
+              type: textarea
+              display: Meta Description por defecto
+              character_limit: 160
+          -
+            handle: seo_image
+            field:
+              type: assets
+              display: Imagen OG por defecto
+              max_files: 1
+              instructions: 'Imagen para redes sociales cuando no hay una específica (1200x630px)'
