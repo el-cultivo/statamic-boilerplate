@@ -1,0 +1,56 @@
+title: Home
+tabs:
+  contenido:
+    display: Contenido
+    sections:
+      -
+        display: Hero
+        fields:
+          -
+            handle: hero_image
+            field:
+              type: assets
+              display: Imagen Hero
+              max_files: 1
+              instructions: 'Imagen principal. Tamaño recomendado: 1920x1080px'
+          -
+            handle: hero_title
+            field:
+              type: text
+              display: Título Hero
+          -
+            handle: hero_description
+            field:
+              type: textarea
+              display: Descripción Hero
+          -
+            handle: hero_cta_label
+            field:
+              type: text
+              display: Texto del botón CTA
+          -
+            handle: hero_cta_url
+            field:
+              type: text
+              display: URL del botón CTA
+              input_type: url
+      -
+        display: Page Builder
+        fields:
+          -
+            handle: page_builder
+            field:
+              type: replicator
+              display: Page Builder
+              sets:
+                group_bloques:
+                  display: Bloques
+                  sets:
+                    texto:
+                      display: Bloque de Texto
+                      fields:
+                        -
+                          handle: content
+                          field:
+                            type: bard
+                            display: Contenido

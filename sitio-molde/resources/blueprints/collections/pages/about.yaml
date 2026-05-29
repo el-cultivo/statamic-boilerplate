@@ -1,0 +1,38 @@
+title: About
+tabs:
+  contenido:
+    display: Contenido
+    sections:
+      -
+        fields:
+          -
+            handle: intro
+            field:
+              type: textarea
+              display: Introducción
+              instructions: 'Texto corto debajo del título'
+          -
+            handle: content
+            field:
+              type: bard
+              display: Contenido principal
+      -
+        display: Page Builder
+        fields:
+          -
+            handle: page_builder
+            field:
+              type: replicator
+              display: Page Builder
+              sets:
+                group_bloques:
+                  display: Bloques
+                  sets:
+                    texto:
+                      display: Bloque de Texto
+                      fields:
+                        -
+                          handle: content
+                          field:
+                            type: bard
+                            display: Contenido

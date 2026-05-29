@@ -1,0 +1,6 @@
+id: contact
+blueprint: contact
+title: Contacto
+slug: contacto
+template: pages/contact
+published: true

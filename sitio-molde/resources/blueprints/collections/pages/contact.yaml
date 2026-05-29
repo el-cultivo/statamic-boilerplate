@@ -1,0 +1,13 @@
+title: Contacto
+tabs:
+  contenido:
+    display: Contenido
+    sections:
+      -
+        fields:
+          -
+            handle: intro
+            field:
+              type: textarea
+              display: Introducción
+              instructions: 'Texto corto debajo del título'
