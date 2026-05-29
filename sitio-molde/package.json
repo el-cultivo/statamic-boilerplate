@@ -11,8 +11,12 @@
         "@tailwindcss/typography": "^0.5.16",
         "@tailwindcss/vite": "^4.0.6",
         "concurrently": "^9.0.1",
-        "laravel-vite-plugin": "^3.1",
+        "laravel-vite-plugin": "^2.0.0",
+        "sass": "^1.99.0",
         "tailwindcss": "^4.0.6",
-        "vite": "^8.0.0"
+        "vite": "^7.0.7"
+    },
+    "dependencies": {
+        "mazorca-core": "^1.6.2"
     }
 }
