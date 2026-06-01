@@ -1,0 +1,35 @@
+<footer class="site-footer">
+    <div class="site-footer__inner">
+
+        {{ if {nav:footer} }}
+            <nav class="footer-nav" aria-label="Navegación footer">
+                {{ nav:footer }}
+                    <a href="{{ url }}"
+                        {{ if new_window }}target="_blank" rel="noopener noreferrer"{{ /if }}
+                        class="{{ if is_current }}is-active{{ /if }}">
+                        {{ title }}
+                    </a>
+                {{ /nav:footer }}
+            </nav>
+        {{ /if }}
+
+        {{ if globals:settings:social_networks }}
+            <ul class="social-links">
+                {{ globals:settings:social_networks }}
+                    {{ if url }}
+                        <li>
+                            <a href="{{ url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ network }}">
+                                {{ network }}
+                            </a>
+                        </li>
+                    {{ /if }}
+                {{ /globals:settings:social_networks }}
+            </ul>
+        {{ /if }}
+
+        <p class="site-footer__copy">
+            &copy; {{ now format="Y" }} {{ site:name }}. Todos los derechos reservados.
+        </p>
+
+    </div>
+</footer>

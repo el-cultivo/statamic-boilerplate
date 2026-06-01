@@ -11,3 +11,11 @@ tabs:
               type: textarea
               display: Introducción
               instructions: 'Texto corto debajo del título'
+  seo:
+    display: SEO
+    sections:
+      -
+        instructions: 'Si están vacíos se usan los valores de Globals > Settings > SEO'
+        fields:
+          -
+            import: seo_fields

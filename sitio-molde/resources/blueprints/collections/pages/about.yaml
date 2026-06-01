@@ -36,3 +36,11 @@ tabs:
                           field:
                             type: bard
                             display: Contenido
+  seo:
+    display: SEO
+    sections:
+      -
+        instructions: 'Si están vacíos se usan los valores de Globals > Settings > SEO'
+        fields:
+          -
+            import: seo_fields

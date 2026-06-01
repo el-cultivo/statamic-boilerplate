@@ -1,4 +1,9 @@
 {
     "snyk.advanced.autoSelectOrganization": true,
-    "folder-color.pathColors": []
+    "yaml.schemas": {
+        "": [
+            "resources/blueprints/**/*.yaml",
+            "content/**/*.yaml"
+        ]
+    }
 }

@@ -1,0 +1,40 @@
+title: SEO Fields
+fields:
+  -
+    handle: seo_title
+    field:
+      type: text
+      display: Meta Title
+      instructions: 'Recomendado: máximo 60 caracteres'
+      character_limit: 60
+      placeholder: 'Ej: Nombre de página | Marca'
+  -
+    handle: seo_description
+    field:
+      type: textarea
+      display: Meta Description
+      instructions: 'Recomendado: entre 120 y 160 caracteres'
+      character_limit: 160
+      placeholder: 'Descripción breve de la página para buscadores...'
+  -
+    handle: og_image
+    field:
+      type: assets
+      display: Imagen OG (Redes Sociales)
+      instructions: 'Tamaño recomendado: 1200x630px'
+      max_files: 1
+      restrict: false
+  -
+    handle: canonical_url
+    field:
+      type: text
+      display: Canonical URL
+      instructions: 'Solo si necesitas especificar una URL canónica diferente'
+      input_type: url
+  -
+    handle: noindex
+    field:
+      type: toggle
+      display: Bloquear indexación (noindex)
+      instructions: 'Activa para que esta página no aparezca en buscadores'
+      default: false

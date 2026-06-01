@@ -1,0 +1,15 @@
+{
+    "name": "el-cultivo/statamic-boilerplate",
+    "description": "Starter kit base de El Cultivo para proyectos Statamic",
+    "type": "statamic-starter-kit",
+    "license": "proprietary",
+    "require": {
+        "statamic/cms": "^5.0"
+    },
+    "extra": {
+        "statamic": {
+            "name": "CLTVO Statamic Boilerplate",
+            "description": "Starter kit base de El Cultivo para proyectos Statamic"
+        }
+    }
+}

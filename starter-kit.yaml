@@ -1,0 +1,15 @@
+export_paths:
+  - resources/views
+  - resources/blueprints
+  - resources/fieldsets
+  - resources/scss
+  - resources/js
+  - content/collections/pages.yaml
+  - content/collections/pages
+  - content/globals
+  - content/trees
+  - vite.config.js
+  - package.json
+  - .gitignore
+  - .vscode
+  - public/favicon

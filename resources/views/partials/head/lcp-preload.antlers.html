@@ -1,0 +1,6 @@
+{{ if hero_image }}
+    {{ asset :id="hero_image" }}
+        <link rel="preload" as="image" href="{{ url }}">
+    {{ /asset }}
+{{ /if }}
+
