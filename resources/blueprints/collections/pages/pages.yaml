@@ -1,0 +1,12 @@
+title: Page
+tabs:
+  main:
+    display: Main
+    sections:
+      -
+        fields:
+          -
+            handle: content
+            field:
+              type: bard
+              display: Contenido

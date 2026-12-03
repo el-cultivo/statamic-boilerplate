@@ -1,0 +1,9 @@
+{
+    "snyk.advanced.autoSelectOrganization": true,
+    "yaml.schemas": {
+        "": [
+            "resources/blueprints/**/*.yaml",
+            "content/**/*.yaml"
+        ]
+    }
+}
